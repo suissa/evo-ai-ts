@@ -27,7 +27,7 @@ dependencies = [
     "sqlalchemy==2.0.40",
     "psycopg2==2.9.10",
     "psycopg2-binary==2.9.10",
-    "google-cloud-aiplatform==1.90.0",
+    "google-cloud-aiplatform==1.133.0",
     "python-dotenv==1.1.0",
     "google-adk==0.3.0",
     "litellm>=1.68.0,<1.69.0",
